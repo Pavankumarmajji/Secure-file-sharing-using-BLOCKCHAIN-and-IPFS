@@ -63,5 +63,13 @@ This ensures that files are tamper-proof, secure, and accessible only to authori
 
 ---
 
-## 📂 Project Structure
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/Pavankumarmajji/Secure-file-sharing-using-BLOCKCHAIN-and-IPFS.git
+
 
